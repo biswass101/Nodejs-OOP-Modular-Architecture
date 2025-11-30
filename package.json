@@ -1,0 +1,53 @@
+{
+  "name": "project-name",
+  "version": "1.0.0",
+  "description": "prject-description",
+  "keywords": [
+    "keywords-1",
+    "keywords-2",
+    "keywords-3"
+  ],
+  "homepage": "https://github.com/<user-name>/<repo-name>#readme",
+  "bugs": {
+    "url": "https://github.com/<user-name>/<repo-name>/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/<user-name>/<repo-name>.git"
+  },
+  "license": "ISC",
+  "author": "<author-name>",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start:dev": "ts-node-dev --respawn --transpile-only src/server.ts",
+    "start:build": "tsc",
+    "start:prod": "node dist/server.js"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "class-transformer": "^0.5.1",
+    "class-validator": "^0.14.3",
+    "cookie-parser": "^1.4.7",
+    "cloudinary": "^1.41.3",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "http-status": "^2.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^9.0.0",
+    "reflect-metadata": "^0.2.2",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.9.3",
+    "uuid": "^13.0.0",
+    "zod": "^4.1.12"
+  },
+  "devDependencies": {
+    "@types/bcrypt": "^6.0.0",
+    "@types/cookie-parser": "^1.4.10",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.5",
+    "@types/jsonwebtoken": "^9.0.10"
+  }
+}
